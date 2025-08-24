@@ -1,0 +1,319 @@
+.main{
+    flex:1;
+    min-height:100vh;
+    padding-bottom:15vh;
+    position: relative;
+}
+
+.main .nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size:22px;
+    padding: 20px;
+    color: #585858;
+}
+.main .nav img{
+    width: 40px;
+    border-radius: 50%;
+}
+
+.main-container{
+    max-width: 900px;
+    margin: auto;
+}
+
+.main .greet{
+    margin: 50px 0px;
+    font-size: 56px;
+    color:#c4c7c5;
+    font-weight: 500;
+    padding: 20px;
+}
+
+.main .greet span{
+    background: -webkit-linear-gradient(16deg,#4b90ff,#ff5546);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.main .cards{
+    display:grid;
+    grid-template-columns: repeat(auto-fill,minmax(180px,1fr));
+    gap: 15px;
+    padding: 20px;
+}
+.main .card{
+    height:200px;
+    padding:15px;
+    background-color:#f0f4f9;
+    border-radius:10px;
+    position:relative;
+    cursor: pointer;
+}
+.main .card img{
+    width:35px;
+    padding:5px;
+    position:absolute;
+    background-color:white;
+    border-radius:20px;
+    bottom:10px;
+    right:10px;
+}
+
+.main .card p{
+    color:#585858;
+    font-size: 17px;
+}
+
+.main .card:hover{
+    background-color: #dfe4ea;
+}
+.main-bottom{
+    position: absolute;
+    bottom: 0;
+    width:100%;
+    max-width: 900px;
+    padding: 0px 20px;
+    margin: auto;
+}
+.search-box{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    background-color:#f0f4f9;
+    padding: 10px 20px;
+    border-radius: 50px;
+}
+.search-box .img{
+    width:24px;
+    cursor:pointer;
+}
+.search-box .input{
+    flex:1;
+    background:transparent;
+    border:none;
+    outline:none;
+    padding:8px;
+    font-size:18px;
+}
+.search-box div{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+.main{
+    flex:1;
+    min-height:100vh;
+    padding-bottom:15vh;
+    position: relative;
+}
+
+.main .nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size:22px;
+    padding: 20px;
+    color: #585858;
+}
+.main .nav img{
+    width: 40px;
+    border-radius: 50%;
+}
+
+.main-container{
+    max-width: 900px;
+    margin: auto;
+}
+
+.main .greet{
+    margin: 50px 0px;
+    font-size: 56px;
+    color:#c4c7c5;
+    font-weight: 500;
+    padding: 20px;
+}
+
+.main .greet span{
+    background: -webkit-linear-gradient(16deg,#4b90ff,#ff5546);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.main .cards{
+    display:grid;
+    grid-template-columns: repeat(auto-fill,minmax(180px,1fr));
+    gap: 15px;
+    padding: 20px;
+}
+.main .card{
+    height:200px;
+    padding:15px;
+    background-color:#f0f4f9;
+    border-radius:10px;
+    position:relative;
+    cursor: pointer;
+}
+.main .card img{
+    width:35px;
+    padding:5px;
+    position:absolute;
+    background-color:white;
+    border-radius:20px;
+    bottom:10px;
+    right:10px;
+}
+
+.main .card p{
+    color:#585858;
+    font-size: 17px;
+}
+
+.main .card:hover{
+    background-color: #dfe4ea;
+}
+.main-bottom{
+    position: absolute;
+    bottom: 0;
+    width:100%;
+    max-width: 900px;
+    padding: 0px 20px;
+    margin: auto;
+}
+.search-box{
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    background-color:#f0f4f9;
+    padding: 10px 20px;
+    border-radius: 50px;
+}
+.search-box .img{
+    width:24px;
+    cursor:pointer;
+}
+.search-box .input{
+    flex:1;
+    background:transparent;
+    border:none;
+    outline:none;
+    padding:8px;
+    font-size:18px;
+}
+.search-box div{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.main .bottom-info{
+    font-size:13px;
+    margin: 15px auto;
+    text-align:center;
+    font-weight: 300;
+}
+
+.greet {
+    opacity: 1;
+    transition: opacity 0.5s ease-out;
+}
+
+.greet.hidden {
+    opacity: 0;
+}
+/* Add your previous styles above */
+
+.animated {
+    opacity: 0;
+    transform: translateY(20px);  /* Start with elements slightly down */
+    animation: fadeInUp 0.5s forwards;  /* Animation name and duration */
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);  /* Initial state: off-screen */
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);  /* Final state: normal position */
+    }
+}
+
+.response-list {
+    margin-top: 20px;
+    background: #f0f4f9;
+    padding: 10px;
+    border-radius: 8px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.response-item {
+    background: #fff;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    opacity: 0; /* Initially hidden */
+    animation: fadeIn 0.5s forwards; /* Each item animates in */
+}
+
+.response-item:last-child {
+    margin-bottom: 0;
+}
+
+.response-text {
+    background: #f7f9fc;
+    padding: 20px;
+    border-radius: 8px;
+    color: #333;
+    font-size: 16px;
+    white-space: pre-line; /* Handles line breaks in text */
+    word-wrap: break-word;
+}
+
+.response-image {
+    width: 100%;
+    max-width: 600px;
+    margin-top: 20px;
+    border-radius: 8px;
+    opacity: 0;  /* Initially hidden */
+    animation: fadeIn 0.5s forwards;  /* Image animation */
+}
+
+.error-message {
+    color: red;
+    font-size: 18px;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #f8d7da;
+    border-radius: 8px;
+    border: 1px solid #f5c6cb;
+    opacity: 0;
+    animation: fadeIn 0.5s forwards;
+}
+
+/* Add a "typing" animation to the search input */
+.input {
+    padding: 12px;
+    font-size: 18px;
+    animation: typing 0.8s steps(10) infinite;
+}
+
+@keyframes typing {
+    0% {
+        border-right: 2px solid #585858;
+    }
+    100% {
+        border-right: 2px solid transparent;
+    }
+}
+
+
+
+
